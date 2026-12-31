@@ -1,0 +1,13 @@
+@media(max-width:860px){
+#burger{display:block}
+#menu{display:none;position:absolute;top:100%;left:0;right:0;background:var(--navy);padding:8px}
+#menu.open{display:grid}#menu a{margin:0;padding:10px}
+.grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:480px){
+section,header,footer{padding-left:12px;padding-right:12px}
+.squad-hero{gap:0}.chibi{padding:0}
+.clock{gap:6px}.clock small{font-size:.65rem}
+.member{padding:12px}.member img{height:200px}
+footer{padding-bottom:100px}
+}

@@ -1,0 +1,21 @@
+#stars{position:fixed;inset:0;pointer-events:none}
+#stars i{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;animation:twinkle 3s infinite}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:25}
+dialog canvas{pointer-events:none}
+.lights{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-around;border-top:2px solid #fff4}
+.lights i{width:12px;height:18px;border-radius:50%;margin-top:5px;background:var(--gold);box-shadow:0 0 16px 4px #ffd16699;animation:twinkle 2s infinite}
+.lights i:nth-child(even){background:var(--pink);animation-delay:1s}
+.chibi img{animation:float 3s ease-in-out calc(var(--i)*.4s) infinite;transform-origin:50% 100%}
+.chibi:hover img,.chibi.wave img{animation:wave .6s ease-in-out 2}
+.chibi.wave span,.chibi:hover span{opacity:1;animation:wave .4s infinite}
+.clock b.tick{animation:tick .4s}
+.list label.pop{animation:tick .4s}
+.smoke i{position:absolute;bottom:90%;left:calc(20% + var(--x,0%));width:40px;height:40px;border-radius:50%;background:#fff3;filter:blur(12px);animation:smoke 4s infinite}
+.smoke i:nth-child(2){--x:18%;animation-delay:1s}.smoke i:nth-child(3){--x:36%;animation-delay:2s}.smoke i:nth-child(4){--x:54%;animation-delay:3s}
+.coal{animation:twinkle .8s infinite alternate}
+@keyframes twinkle{50%{opacity:.3}}
+@keyframes float{50%{transform:translateY(-10px) scale(1.015)}}
+@keyframes wave{25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}
+@keyframes tick{40%{transform:scale(1.1)}}
+@keyframes smoke{to{transform:translateY(-120px) scale(2.5);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
